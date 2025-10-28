@@ -1,0 +1,104 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700');
+
+/* Fontawesome */
+@import url('https://use.fontawesome.com/releases/v6.1.2/css/all.css');
+
+/* Cards */
+@import url("components/cards.css");
+
+/* Buttons */
+@import url("components/buttons.css");
+
+/* Utilities */
+body {
+  margin: 0;
+  font-family: Open Sans;
+}
+
+h1, h2, h3, h4 {
+  font-family: Poppins;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Custom design below! */
+.hero-image {
+  background-image: url(../images/poptarthero.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 800px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 80px;
+  font-weight: 700;
+  margin: 0px 0px 20px 0px;
+}
+
+.hero-cta {
+  border: 2px solid rgb(24, 24, 24);
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-size: 35px;
+  font-weight: 600;
+  color: rgb(24, 24, 24);
+  padding: 20px 50px;
+}
+
+.how-it-works {
+  height: 600px;
+  width: 100%;
+  background-color: rgba(255, 192, 203, 0.606);
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.how-it-works h2 {
+ text-align: center;
+ margin-bottom: 50px;
+}
+
+.cards {
+  width: 900px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card {
+  width: 300px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: rgb(250, 174, 187);
+  border-radius: 10px;
+  margin: 0px 10px 0px 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 55%;
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: rgba(162, 162, 162, 0.391);
+  color: black;
+  text-align: center;
+}
